@@ -1,0 +1,71 @@
+body {
+    font-family: arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff;
+}
+header {
+    background-color: darkred;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
+nav a:hover {
+    text-decoration: underline;
+}
+nav a:active {
+    color: bisque;
+}
+.about-section {
+    padding: 20px;
+    background-color: rgb(170, 123, 135);
+}
+#quote {
+    padding: 20px;
+    background-color: #ddd;
+    font-style: italic;
+    border-left: 5px solid darkblue;
+}
+#skills ul li:first-child {
+    color: beige;
+    font-weight: bold;
+}
+#skilss ul li:last-child{
+    color: burlywood;
+    font-style: italic;
+}
+form input, form textarea {
+    display: block;
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+}
+form input:focus, form textarea:focus {
+    border: 2px solid gainsboro;
+    outline: none;
+
+}
+form input[type="submit"] {
+    background-color: brown;
+    color: white;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+}
+form input[type="submit"]:hover {
+    background-color: burlywood;
+}
+footer {
+    text-align: center;
+    background-color: darkred;
+    color: white;
+    padding: 10px;
+    margin-top: 20px;
+}
